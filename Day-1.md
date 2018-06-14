@@ -1,7 +1,7 @@
 Angular 6
-<toolchains>
+   <toolchains>
 
-  <toolchain>
+      <toolchain>
 
      <type>jdk</type>
 
